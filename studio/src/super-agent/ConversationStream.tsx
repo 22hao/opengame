@@ -3443,7 +3443,7 @@ export function ConversationStream({
             />
           ) : (
             <CreationHome
-              active={active}
+              active={active} historyCount={conversations.length}
               templates={homeTemplates}
               onHomePrompt={applyHomeExample}
               composer={landingComposer}
